@@ -7,6 +7,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Catalogue.Api", "src\Catalogue.Api\Catalogue.Api.csproj", "{9919962D-9D6E-4209-864B-089C6E015761}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Catalogue.Api.Tests", "tests\Catalogue.Api.Tests\Catalogue.Api.Tests.csproj", "{DD121958-927D-4514-988C-B4E7C842341B}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -29,11 +33,24 @@ Global
 		{9919962D-9D6E-4209-864B-089C6E015761}.Release|x64.Build.0 = Release|Any CPU
 		{9919962D-9D6E-4209-864B-089C6E015761}.Release|x86.ActiveCfg = Release|Any CPU
 		{9919962D-9D6E-4209-864B-089C6E015761}.Release|x86.Build.0 = Release|Any CPU
+		{DD121958-927D-4514-988C-B4E7C842341B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD121958-927D-4514-988C-B4E7C842341B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD121958-927D-4514-988C-B4E7C842341B}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{DD121958-927D-4514-988C-B4E7C842341B}.Debug|x64.Build.0 = Debug|Any CPU
+		{DD121958-927D-4514-988C-B4E7C842341B}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{DD121958-927D-4514-988C-B4E7C842341B}.Debug|x86.Build.0 = Debug|Any CPU
+		{DD121958-927D-4514-988C-B4E7C842341B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD121958-927D-4514-988C-B4E7C842341B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DD121958-927D-4514-988C-B4E7C842341B}.Release|x64.ActiveCfg = Release|Any CPU
+		{DD121958-927D-4514-988C-B4E7C842341B}.Release|x64.Build.0 = Release|Any CPU
+		{DD121958-927D-4514-988C-B4E7C842341B}.Release|x86.ActiveCfg = Release|Any CPU
+		{DD121958-927D-4514-988C-B4E7C842341B}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{9919962D-9D6E-4209-864B-089C6E015761} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{DD121958-927D-4514-988C-B4E7C842341B} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 	EndGlobalSection
 EndGlobal
