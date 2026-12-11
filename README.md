@@ -38,6 +38,6 @@ Problem caught: all 12 tests of the first search service passed, yet 10 of 15 pl
 
 ## Planned
 
-- **kafka-consumer-check**: duplicate handling, retries with backoff, commit after success, a dead-letter topic and a correlation ID in logs.
-- **Hybrid search**: ID-like queries to Elasticsearch, text queries to Qdrant, unclear ones to both, merged by reciprocal rank fusion.
-- **mongo-query-check**: missing indexes, queries with no limit and lookups repeated in a loop.
+- **api-contract-check**: catch breaking API changes before they reach customers.
+- **mongo-query-check**: slow MongoDB queries, such as missing indexes, no limit and lookups repeated in a loop.
+- **search-relevance-check**: test which engine answers each query and where the right result ranks. Needs hybrid search first: ID-like queries to Elasticsearch, text queries to Qdrant, unclear ones to both, merged by reciprocal rank fusion.
